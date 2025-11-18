@@ -1,0 +1,62 @@
+<!-- Porsche Hero Section - HTML Structure -->
+<div class="porsche-hero-wrapper">
+  <!-- Header -->
+  <header class="porsche-header">
+    <div class="header-content">
+      <div class="header-logo">
+        <svg width="80" height="60" viewBox="0 0 80 60" fill="none">
+          <text x="40" y="35" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="white">PORSCHE</text>
+        </svg>
+      </div>
+      <nav class="header-nav">
+        <ul>
+          <li><a href="#models">Models</a></li>
+          <li><a href="#shopping">Shopping</a></li>
+          <li><a href="#experience">Experience</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <!-- Background Video Container -->
+    <div class="hero-video-container">
+      <video id="heroVideo" class="hero-video" autoplay muted loop playsinline>
+        <source src="https://cdn.pixabay.com/video/2022/06/09/119929-720634978_large.mp4" type="video/mp4">
+      </video>
+      <div class="video-overlay"></div>
+    </div>
+
+    <!-- Hero Content -->
+    <div class="hero-content">
+      <div class="hero-text-container">
+        <h1 class="hero-title">The new Cayenne Electric</h1>
+        <p class="hero-subtitle">All-electric performance meets Porsche DNA</p>
+      </div>
+
+      <!-- CTA Button -->
+      <div class="hero-cta-container">
+        <a href="#" class="hero-cta-button" aria-label="World Premiere on 19 November">
+          World Premiere on 19 November
+        </a>
+      </div>
+
+      <!-- Video Control Button -->
+      <div class="video-controls">
+        <button class="video-button" id="videoButton" aria-label="Pause Video">
+          <svg class="icon-pause" width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <rect x="6" y="4" width="4" height="16" fill="white"/>
+            <rect x="14" y="4" width="4" height="16" fill="white"/>
+          </svg>
+          <svg class="icon-play" width="24" height="24" viewBox="0 0 24 24" fill="none" style="display: none;">
+            <path d="M8 5v14l11-7z" fill="white"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Clickable Overlay -->
+    <a href="#" class="hero-clickable-area" aria-label="World Premiere on 19 November"></a>
+  </section>
+</div>
